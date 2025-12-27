@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://0m3sbigtttip"]
+
+[ext_resource type="Script" uid="uid://t5vsmja0ms5e" path="res://scripts/Collectable.cs" id="1_ambod"]
+[ext_resource type="Texture2D" uid="uid://deqmc0bsgxhvf" path="res://assets/sprites/collectables/P_point.png" id="2_ambod"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ceb53"]
+
+[node name="P-Block" type="Area2D"]
+script = ExtResource("1_ambod")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ceb53")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_ambod")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

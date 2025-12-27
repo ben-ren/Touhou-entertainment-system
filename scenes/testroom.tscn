@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://c4uosg4y4mpv"]
+
+[ext_resource type="PackedScene" uid="uid://b8o2nyqpcudsb" path="res://subscenes/player.tscn" id="1_d7cgf"]
+
+[node name="Node" type="Node"]
+
+[node name="player" parent="." instance=ExtResource("1_d7cgf")]
